@@ -1,4 +1,4 @@
-[Welcome to the dna-barcodes wiki!](https://github.com/barionleg/dna-barcodes/wiki/Home/)
+[Welcome to the dna-barcodes wiki!](https://github.com/barionleg/barcoddna/wiki/Home/)
 
 # dna-barcodes
 
