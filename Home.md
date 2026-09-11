@@ -1,5 +1,10 @@
 [Welcome to the barcoddna wiki!](https://github.com/barionleg/barcoddna/wiki/Home/)
 
+https://www.bioconductor.org/packages/release/bioc/vignettes/DNABarcodes/inst/doc/DNABarcodes.html
+
+<img width="517" height="439" alt="image" src="https://github.com/user-attachments/assets/ed22c77f-58ec-4fab-af7d-ae4fb56f3668" />
+
+
 <html>
 <body>
 <!--StartFragment-->
